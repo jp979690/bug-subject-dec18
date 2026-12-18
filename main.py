@@ -17,6 +17,7 @@ assert "\n" not in TEXT
 
 
 def main():
+    # The harness reads exactly one file, so write exactly one line.
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(TEXT + "\n")
