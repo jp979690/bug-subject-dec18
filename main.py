@@ -5,6 +5,7 @@ import os
 
 TEXT = "Bug: the app deleted my work right after I clicked 'Delete my work' to check whether the button was merely decorative"
 
+# The gate counts the trailing newline, so keep one character spare.
 assert len(TEXT) + 1 <= 200
 assert "\n" not in TEXT
 
