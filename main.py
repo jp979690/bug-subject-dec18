@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Revision: line sharpened and gate limit re-checked before submission.
+# Revision: line sharpened, gate limit re-checked, and the button kept decorative.
 """One line: a bug-report subject line where the reporter is obviously at fault."""
 import os
 
