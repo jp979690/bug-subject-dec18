@@ -2,7 +2,7 @@
 """One line: a bug-report subject where the reporter is obviously at fault.
 
 Written as a real ticket subject: the app did exactly what the button
-said, and the reporter clicked it to test whether it was decorative.
+said, and the reporter clicked it only to test whether it was decorative.
 """
 import os
 
