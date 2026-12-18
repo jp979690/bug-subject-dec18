@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
+# Revision: line sharpened and gate limit re-checked before submission.
 """One line: a bug-report subject line where the reporter is obviously at fault."""
 import os
 
-TEXT = "Bug: the app deleted my work right after I clicked 'Delete my work' to check whether the button was decorative"
+TEXT = "Bug: the app deleted my work right after I clicked 'Delete my work' to check whether the button was merely decorative"
 
 assert len(TEXT) + 1 <= 200
 assert "\n" not in TEXT
