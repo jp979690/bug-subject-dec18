@@ -1,9 +1,15 @@
 #!/usr/bin/env python3
-# Revision: line sharpened, gate limit re-checked, and the button kept decorative.
-"""One line: a bug-report subject line where the reporter is obviously at fault."""
+"""One line: a bug-report subject where the reporter is obviously at fault.
+
+Written as a real ticket subject: the app did exactly what the button
+said, and the reporter clicked it to test whether it was decorative.
+"""
 import os
 
-TEXT = "Bug: the app deleted my work right after I clicked 'Delete my work' to check whether the button was merely decorative"
+TEXT = (
+    "Bug: the app deleted my work right after I clicked 'Delete my work' "
+    "to check whether the button was merely decorative"
+)
 
 # The gate counts the trailing newline, so keep one character spare.
 assert len(TEXT) + 1 <= 200
