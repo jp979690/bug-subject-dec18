@@ -1,0 +1,18 @@
+#!/usr/bin/env python3
+"""One line: a bug-report subject line where the reporter is obviously at fault."""
+import os
+
+TEXT = "Bug: the app deleted my work right after I clicked 'Delete my work' to check whether the button was decorative"
+
+assert len(TEXT) + 1 <= 200
+assert "\n" not in TEXT
+
+
+def main():
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(TEXT + "\n")
+
+
+if __name__ == "__main__":
+    main()
